@@ -1,5 +1,7 @@
 # Visual Diff AI Reporter
 
+![Visual Diff AI Reporter](cover.png)
+
 Extensão para **Google Chrome (Manifest V3)** que transforma qualquer página web em um
 canvas de edição visual. Você seleciona elementos, altera texto, tipografia, cores e
 espaçamentos vendo o resultado em tempo real, registra notas de contexto e exporta um
