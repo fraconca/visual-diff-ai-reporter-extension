@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Visual Diff AI Reporter",
+  "version": "1.0.0",
+  "description": "Edite qualquer página visualmente, registre before/after e exporte um relatório .md otimizado para agentes de IA de código.",
+  "minimum_chrome_version": "102",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Visual Diff AI Reporter — ativar inspetor",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "toggle-inspector": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+E",
+        "mac": "Command+Shift+E"
+      },
+      "description": "Ativar/desativar o inspetor visual"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "panel.css",
+        "icons/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

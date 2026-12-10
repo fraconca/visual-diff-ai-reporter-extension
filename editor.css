@@ -1,0 +1,126 @@
+/*
+ * Visual Diff AI Reporter — page-level inspector chrome.
+ * Only fixed-position overlays live here. They never alter the host layout.
+ * All values are namespaced and use !important so host CSS cannot win.
+ */
+
+#__vd-hover-outline,
+#__vd-selected-outline {
+  position: fixed !important;
+  z-index: 2147483644 !important;
+  pointer-events: none !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transition: top 60ms linear, left 60ms linear, width 60ms linear, height 60ms linear !important;
+}
+
+#__vd-hover-outline {
+  outline: 1.5px solid #d7fb57 !important;
+  outline-offset: 0 !important;
+  background: rgba(215, 251, 87, 0.07) !important;
+  border-radius: 2px !important;
+}
+
+#__vd-selected-outline {
+  outline: 1.5px solid #d7fb57 !important;
+  outline-offset: 0 !important;
+  background: rgba(215, 251, 87, 0.06) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 0 0 1px rgba(10, 11, 9, 0.25) !important;
+}
+
+#__vd-selected-outline .vd-corner {
+  position: absolute !important;
+  width: 5px !important;
+  height: 5px !important;
+  background: #d7fb57 !important;
+  border: 1px solid #0a0b09 !important;
+  border-radius: 1px !important;
+}
+
+#__vd-selected-outline .vd-corner:nth-child(1) { top: -3px !important; left: -3px !important; }
+#__vd-selected-outline .vd-corner:nth-child(2) { top: -3px !important; right: -3px !important; }
+#__vd-selected-outline .vd-corner:nth-child(3) { bottom: -3px !important; left: -3px !important; }
+#__vd-selected-outline .vd-corner:nth-child(4) { bottom: -3px !important; right: -3px !important; }
+
+#__vd-hover-label,
+#__vd-selected-label {
+  position: fixed !important;
+  z-index: 2147483645 !important;
+  pointer-events: none !important;
+  font-family: "SFMono-Regular", "JetBrains Mono", Consolas, monospace !important;
+  font-size: 10px !important;
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0 !important;
+  white-space: nowrap !important;
+  padding: 3px 6px !important;
+  border-radius: 3px !important;
+  box-sizing: border-box !important;
+  text-transform: none !important;
+}
+
+#__vd-hover-label {
+  background: #171a12 !important;
+  color: #e8ecd9 !important;
+  border: 1px solid #3d4631 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
+}
+
+#__vd-hover-label b {
+  color: #d7fb57 !important;
+  font-weight: 600 !important;
+}
+
+#__vd-hover-label i {
+  color: #79836d !important;
+  font-style: normal !important;
+}
+
+#__vd-selected-label {
+  background: #d7fb57 !important;
+  color: #0a0b09 !important;
+  border: 1px solid #d7fb57 !important;
+  font-weight: 600 !important;
+}
+
+#__vd-toast {
+  position: fixed !important;
+  z-index: 2147483647 !important;
+  left: 50% !important;
+  bottom: 20px !important;
+  transform: translateX(-50%) !important;
+  pointer-events: none !important;
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif !important;
+  font-size: 12px !important;
+  line-height: 1.4 !important;
+  padding: 9px 14px !important;
+  border-radius: 7px !important;
+  background: #141711 !important;
+  color: #eef1e6 !important;
+  border: 1px solid #d7fb57 !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35) !important;
+  opacity: 0 !important;
+  transition: opacity 160ms ease !important;
+}
+
+#__vd-toast.vd-visible {
+  opacity: 1 !important;
+}
+
+html.__vd-active,
+html.__vd-active body,
+html.__vd-active a,
+html.__vd-active button,
+html.__vd-active [role="button"] {
+  cursor: crosshair !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #__vd-hover-outline,
+  #__vd-selected-outline,
+  #__vd-toast {
+    transition: none !important;
+  }
+}
