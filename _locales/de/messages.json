@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Visual Diff AI Reporter"
+  },
+  "extDescription": {
+    "message": "Bearbeiten Sie jede Webseite visuell, erfassen Sie Before/After-Diffs und exportieren Sie einen .md-Bericht für KI-Coding-Agenten."
+  },
+  "actionTitle": {
+    "message": "Visual Diff AI Reporter — Inspektor umschalten"
+  },
+  "commandToggle": {
+    "message": "Visuellen Inspektor umschalten"
+  }
+}

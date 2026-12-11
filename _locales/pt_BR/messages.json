@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Visual Diff AI Reporter"
+  },
+  "extDescription": {
+    "message": "Edite qualquer página visualmente, registre before/after e exporte um relatório .md otimizado para agentes de IA de código."
+  },
+  "actionTitle": {
+    "message": "Visual Diff AI Reporter — ativar inspetor"
+  },
+  "commandToggle": {
+    "message": "Ativar/desativar o inspetor visual"
+  }
+}

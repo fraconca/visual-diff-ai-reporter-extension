@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Visual Diff AI Reporter"
+  },
+  "extDescription": {
+    "message": "あらゆるWebページを視覚的に編集し、Before/Afterの差分を記録して、AIコーディングエージェント向けの.mdレポートを出力します。"
+  },
+  "actionTitle": {
+    "message": "Visual Diff AI Reporter — インスペクターを切り替え"
+  },
+  "commandToggle": {
+    "message": "ビジュアルインスペクターを切り替え"
+  }
+}

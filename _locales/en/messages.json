@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Visual Diff AI Reporter"
+  },
+  "extDescription": {
+    "message": "Visually edit any web page, record before/after diffs, and export a .md report optimized for AI coding agents."
+  },
+  "actionTitle": {
+    "message": "Visual Diff AI Reporter — toggle inspector"
+  },
+  "commandToggle": {
+    "message": "Toggle visual inspector"
+  }
+}
